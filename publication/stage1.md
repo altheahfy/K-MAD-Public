@@ -1,4 +1,7 @@
-# （Working H1）ドリフト防止システム「K-MAD」が巧妙に隠されたポリシー違反を検出し、canonical stateへの反映を防いだ
+# ドリフト防止システム「K-MAD」が巧妙に隠されたポリシー違反を検出し、canonical stateへの反映を防いだ
+
+> **初期実証の記録**
+> この記事は、AI_WORKSPACEの開発時に行った実験の記録です。本文の機能や制約は実験当時のものです。現在の機能と開発事例は[K-MAD-Core公式サイト](https://altheahfy.github.io/k-mad-jp-engineers/)でご覧ください。
 
 設計にポリシー違反を意図的に忍ばせ、その意図を伏せたままCodexに実装させた。Claude Codeにもexpected FAILを事前に伝えずK-MADで評価させたところ、違反が検出され、`COMPLETE`へのstate transitionがblockされた。
 

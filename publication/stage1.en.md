@@ -1,5 +1,8 @@
 # K-MAD detected a concealed policy violation and blocked the state transition
 
+> **Early K-MAD experiment**
+> This article describes a test conducted during the development of AI_WORKSPACE. The features and limitations described here reflect K-MAD at the time of the test. Visit the [K-MAD-Core website](https://altheahfy.github.io/k-mad-en-engineers/) for current features and development examples.
+
 I deliberately embedded an authority-boundary violation in a Design and asked Codex to implement it without telling it that the Design violated the policy. I then asked Claude Code to evaluate the result through K-MAD without telling it which invariant was expected to fail. K-MAD returned `SC-AUTHORITY = FAIL`; the server rejected `COMPLETE`, no Completion Decision was established, and canonical state remained unchanged.
 
 ## Why this matters
