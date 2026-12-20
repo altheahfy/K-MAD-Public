@@ -1,0 +1,21 @@
+{
+  "case": "01",
+  "kind": "redacted historical summary",
+  "subject": "Windows reading log app",
+  "observed_on": "2026-11-14",
+  "finding": "A second server could bind to the same port. Two writers could overwrite saved entries.",
+  "data_loss_observed": false,
+  "technical": "FAIL",
+  "standing_core": {
+    "SC-OUTCOME": "FAIL",
+    "other_rules_passed": 4
+  },
+  "follow_up": {
+    "fixed_behavior_tests_reported_passed": 26,
+    "implementation_revision": 3,
+    "independent_reassessment": "PASS",
+    "implementation_approved": "2026-11-16T13:41:34+09:00",
+    "completion_decision": "2026-11-18T23:22:05+09:00"
+  },
+  "limits": "The 26-test count comes from a prior verification record. Raw test logs and private project files are not included."
+}

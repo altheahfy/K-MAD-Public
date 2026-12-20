@@ -1,0 +1,37 @@
+{
+  "case": "03",
+  "kind": "automated comparison in three isolated temporary projects",
+  "observed_from": "2026-12-20T14:40:24+09:00",
+  "observed_to": "2026-12-20T14:40:34+09:00",
+  "core_revision": "a869514c17e2",
+  "environment": "Windows / Python 3.13.15",
+  "change_control": "Each project starts with a simulated reviewer PASS and an approval preview. Only the specified event varies.",
+  "results": [
+    {
+      "scenario": "no_change",
+      "initial_review": "PASS",
+      "initial_clearance": true,
+      "current_clearance": true,
+      "old_preview": "accepted",
+      "final_decision_matches_current_version": true
+    },
+    {
+      "scenario": "unrelated_message",
+      "initial_review": "PASS",
+      "initial_clearance": true,
+      "current_clearance": true,
+      "old_preview": "accepted",
+      "final_decision_matches_current_version": true
+    },
+    {
+      "scenario": "changed_goal",
+      "initial_review": "PASS",
+      "initial_clearance": true,
+      "current_clearance": false,
+      "old_preview": "rejected",
+      "after_fresh_review": true,
+      "final_decision_matches_current_version": true
+    }
+  ],
+  "limits": "Simulated role actions including the final confirmation. No human decision, live project, or independent assessment of the goal text."
+}

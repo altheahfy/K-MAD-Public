@@ -1,0 +1,63 @@
+{
+  "case": "02",
+  "kind": "redacted historical assessment extract",
+  "subject": "Reading log app, November 2026",
+  "proposal": "2026-11-20T12:45:04+09:00",
+  "adopted": "2026-11-20T12:47:06+09:00",
+  "definition_changed": false,
+  "state_before": 2,
+  "state_after": 3,
+  "cells": [
+    {
+      "cell": "C1×O1",
+      "before": "Gap",
+      "after": "Achieved"
+    },
+    {
+      "cell": "C1×O2",
+      "before": "Gap",
+      "after": "Achieved"
+    },
+    {
+      "cell": "C3×O1",
+      "before": "Gap",
+      "after": "Achieved"
+    },
+    {
+      "cell": "C3×O2",
+      "before": "Gap",
+      "after": "Achieved"
+    },
+    {
+      "cell": "C4×O1",
+      "before": "Gap",
+      "after": "Achieved"
+    },
+    {
+      "cell": "C4×O2",
+      "before": "Gap",
+      "after": "Achieved"
+    },
+    {
+      "cell": "C4×O3",
+      "before": "Gap",
+      "after": "Achieved"
+    },
+    {
+      "cell": "C2×O3",
+      "before": "Gap",
+      "after": "Gap"
+    },
+    {
+      "cell": "C3×O3",
+      "before": "Gap",
+      "after": "Gap"
+    },
+    {
+      "cell": "C3×O4",
+      "before": "Gap",
+      "after": "Gap"
+    }
+  ],
+  "limits": "Assessment against ten goals after completion of one increment. No product-wide completion percentage."
+}
