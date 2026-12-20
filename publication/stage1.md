@@ -203,12 +203,9 @@ Current Outcomeに対するPlan、Acceptance Criteria、Test Plan、implementati
 
 > 明示的に定義されたdevelopment policy / verification basisに対してRepository realityを観測し、semantic violationを検出し、その`FAIL`をstate transition rejectionへ接続できた。
 
-## 過去資料
+## 現在のK-MADと過去の資料
 
-K-MADの過去段階を記録した公開資料は、履歴として以下に保存している。
+本記事は、AI_WORKSPACEの開発でK-MADを検証した当時の実装と実験結果を記録したものです。
 
-- [旧エンジニア向け記事](https://altheahfy.github.io/k-mad-jp-engineers/)
-- [旧非エンジニア向け記事](https://altheahfy.github.io/k-mad-jp-non-engineers/)
-- [AI_Controller legacy repository](https://github.com/altheahfy/AI_Controller)
-
-これらは各時点におけるK-MADの考え方・実装を記録したものであり、現在のアーキテクチャやStage 1実装を示すものではない。
+- [K-MAD-Core 公式サイト](https://altheahfy.github.io/k-mad-jp-engineers/) で現在の機能と開発事例を紹介しています。過去の記事はフッターの「Archive」から参照できます。
+- [AI_Controller 旧リポジトリ](https://github.com/altheahfy/AI_Controller)

@@ -207,12 +207,9 @@ The technical milestone established here is narrower:
 
 > Against an explicitly defined development policy and verification basis, the system observed repository reality, detected a semantic violation, and connected that `FAIL` to rejection of a state transition.
 
-## Historical context
+## K-MAD today and earlier work
 
-Earlier public materials documenting previous stages of K-MAD are preserved here:
+This experiment tested K-MAD during the development of AI_WORKSPACE. It documents the implementation at the time of the experiment.
 
-- [Earlier engineer-oriented article](https://altheahfy.github.io/k-mad-en-engineers/)
-- [Earlier non-engineer-oriented article](https://altheahfy.github.io/k-mad-en-non-engineers/)
+- [K-MAD-Core official site](https://altheahfy.github.io/k-mad-en-engineers/) — current features and development evidence. Earlier articles are available through Archive in the footer.
 - [AI_Controller legacy repository](https://github.com/altheahfy/AI_Controller)
-
-These materials reflect K-MAD as it existed at those earlier stages and should not be read as the current architecture or current Stage 1 implementation.
